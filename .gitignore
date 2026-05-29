@@ -1,0 +1,25 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Cuda/compiled binaries
+*.so
+
+# Environment files
+.env
+.env.secret
+.venv/
+env/
+venv/
+ENV/
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# Project specific ignores
+debug_outputs/
+diagnosis_report.txt
+remap_report.txt
+dataset_yolo_remapped/
+runs/

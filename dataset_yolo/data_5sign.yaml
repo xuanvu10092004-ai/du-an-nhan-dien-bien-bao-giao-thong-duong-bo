@@ -1,0 +1,24 @@
+# data_5sign.yaml
+# Dataset 5 bien bao giao thong Viet Nam (compact class IDs 0-4)
+# Tao tu remap_labels.py tu dataset_yolo goc (sparse IDs 8,9,10,38,44)
+#
+# Mapping goc:
+#   Sparse ID 8  -> Compact 0: Ben xe buyt
+#   Sparse ID 9  -> Compact 1: Noi giao nhau theo vong xuyen
+#   Sparse ID 10 -> Compact 2: Cam dung va do xe
+#   Sparse ID 38 -> Compact 3: Gioi han toc do 50km/h
+#   Sparse ID 44 -> Compact 4: Nguy hiem khac
+
+path: dataset_yolo_remapped
+train: train/images
+val:   val/images
+test:  test/images
+
+nc: 5
+
+names:
+  0: "Bến xe buýt"
+  1: "Nơi giao nhau theo vòng xuyến"
+  2: "Cấm dừng và đỗ xe"
+  3: "Giới hạn tốc độ 50km/h"
+  4: "Nguy hiểm khác"
